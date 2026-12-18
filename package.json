@@ -1,0 +1,33 @@
+{
+  "name": "nor-bot",
+  "version": "2.0.0",
+  "description": "Advanced 𝘋𝘳. 𝘢𝘩𝘮𝘦𝘥 Bot System - WhatsApp & Telegram Multi-Protocol",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "@grammyjs/hydrate": "^1.0.0",
+    "@grammyjs/i18n": "^1.0.0",
+    "@grammyjs/parse-mode": "^1.0.0",
+    "@grammyjs/runner": "^1.0.0",
+    "@whiskeysockets/baileys": "^6.7.0",
+    "axios": "^1.6.8",
+    "chalk": "^4.1.2",
+    "crypto": "^1.0.1",
+    "dotenv": "^16.4.7",
+    "fs-extra": "^11.2.0",
+    "grammy": "^1.32.0",
+    "moment": "^2.30.1",
+    "pino": "^9.6.0",
+    "qrcode": "^1.5.0",
+    "systeminformation": "^5.23.10"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "author": "SPIDER | @d_e_vn",
+  "license": "MIT"
+}
